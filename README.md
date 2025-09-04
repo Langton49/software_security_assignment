@@ -4,7 +4,7 @@ A simple Python project that simulates rolling dice.
 
 ---
 
-## 🚀 Features
+## Features
 - Roll dice with any number of sides (6, 12, 20, etc.).
 - Keeps asking until you quit.
 - Colored and styled terminal output.
@@ -12,7 +12,7 @@ A simple Python project that simulates rolling dice.
 
 ---
 
-## 📦 Installation
+## Installation
 
 1. Clone this repository or download the script:
    ```bash
